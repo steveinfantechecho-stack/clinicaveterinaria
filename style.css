@@ -1,0 +1,267 @@
+/* ==== ESTILOS GENERALES ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+  background-color: #f7f9fc;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* ==== HEADER ==== */
+header {
+  background-color: #0d3b66;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+header h1 span {
+  color: #ffd700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* ==== HERO / INICIO ==== */
+.hero {
+  background: linear-gradient(rgba(13,59,102,0.6), rgba(13,59,102,0.6)), 
+              url('img/hero.jpg') center/cover no-repeat;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background-color: #ffd700;
+  color: #0d3b66;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffcd00;
+}
+
+/* ==== SECCIONES ==== */
+.section {
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  color: #0d3b66;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #ffd700;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.light-bg {
+  background-color: #eaf1f8;
+}
+
+/* ==== SERVICIOS ==== */
+.servicios-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.servicio {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.servicio:hover {
+  transform: translateY(-5px);
+}
+
+.servicio img {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+}
+
+.servicio h3 {
+  color: #0d3b66;
+  margin: 1rem 0 0.5rem;
+}
+
+.servicio p {
+  padding: 0 1rem 1.5rem;
+  color: #555;
+}
+
+/* ==== GALERÍA ==== */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.galeria-grid img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.galeria-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ==== TESTIMONIOS ==== */
+.testimonios-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+  color: #333;
+}
+
+/* ==== CONTACTO ==== */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  background-color: #0d3b66;
+  color: white;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #09406d;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background-color: #0d3b66;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+}
+
+footer .social a {
+  color: #ffd700;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+footer .social a:hover {
+  color: white;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background-color: #0d3b66;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    display: none;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  header h1 {
+    margin-bottom: 1rem;
+  }
+}
